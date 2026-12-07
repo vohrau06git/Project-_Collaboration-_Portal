@@ -1,5 +1,5 @@
 
-# Project Collaboration Portal
+* Project Collaboration Portal
 
 # Introduction
 Project Collaboration Portal is a web-based application developed to help students manage and collaborate on projects.
